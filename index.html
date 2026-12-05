@@ -205,6 +205,18 @@ const ME = {
   ticker: ["AI agents", "Design", "SSH & Git"],
   projects: [
     {
+      title: "Attentry", sub: "Your AI writes the code. Attentry checks it, without AI.", status: "Shipped", logo: "attentry.png",
+      role: "My own project, free and open source (MIT)",
+      points: [
+        "Watches the code Claude Code or Codex writes and flags security holes, crash risks, copied code and dead code",
+        "Speaks up at four moments: when you ask, before an edit, after an edit, and with a change card at the end",
+        "Runs your tests in the background and tells the agent what failed",
+        "Runs locally with no API key and no extra AI model"
+      ],
+      spec: ["VS Code", "Cursor", "Windsurf", "Antigravity"],
+      url: "https://attentry.js.org", urlText: "attentry.js.org"
+    },
+    {
       title: "GitNomad", sub: "Manage Git repos from your phone", status: "Shipped", mark: "G", color: "#1d4ed8",
       role: "Built it with a friend",
       points: [
@@ -240,7 +252,7 @@ const ME = {
     "<b>AgentinFlow</b>, an AI automation agency. We build AI agents and automations that take the boring, repetitive work off a business’s plate.",
     "On the side, I shipped GitNomad with a friend, and you’ll often find me at a hackathon."
   ],
-  facts: [["Based in","India"],["Co-founded","Zextiria AI, AgentinFlow"],["Role","CTO at Zextiria AI"],["Builds","AI agents & dev tools"],["Shipped","GitNomad"]],
+  facts: [["Based in","India"],["Co-founded","Zextiria AI, AgentinFlow"],["Role","CTO at Zextiria AI"],["Builds","AI agents & dev tools"],["Shipped","Attentry, GitNomad"]],
   email: "aarvsinghchauhan@gmail.com",
   links: [["LinkedIn","https://www.linkedin.com/in/aarv-singh-chauhan-4a7987291/"],["GitHub","https://github.com/Aarv-1o"]]
 };
@@ -272,7 +284,7 @@ const VIEWS = [
     '<div class="ctas"><a class="btn p" href="#work" data-go="work"><span>See my work →</span></a>' + ME.links.map(linkBtn).join('') + '</div>' +
     '<div class="ticker">' + ME.ticker.map(t => '<span>' + t + '</span>').join('') + '</div>' +
     '<figure class="shot"><img src="aarv-2.webp" alt="Portrait of ' + full + '"></figure></div></div>'],
-  ["work","Work", () => '<p class="eyebrow">Work</p><h1 class="pt">What I’ve shipped</h1><p class="intro">Built with a friend and live on the Play Store.</p><div class="stack">' + ME.projects.map(card).join('') + '</div>'],
+  ["work","Work", () => '<p class="eyebrow">Work</p><h1 class="pt">What I’ve shipped</h1><p class="intro">A code checker for AI agents, and an app for coding from your phone.</p><div class="stack">' + ME.projects.map(card).join('') + '</div>'],
   ["ventures","Ventures", () => '<p class="eyebrow">Ventures</p><h1 class="pt">My startups</h1><p class="intro">Two companies I co-founded.</p><div class="stack">' + ME.ventures.map(card).join('') + '</div>'],
   ["about","About", () => '<p class="eyebrow">About</p><h1 class="pt">A bit about me</h1><div class="bio">' + ME.bio.map(t => '<p>' + t + '</p>').join('') + '<p class="motto">Always learning. <span>Always building.</span></p></div><div class="facts">' +
     ME.facts.map(f => '<div class="fact"><span>' + f[0] + '</span><b>' + f[1] + '</b></div>').join('') + '</div>'],
